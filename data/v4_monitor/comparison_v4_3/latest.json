@@ -1,6 +1,6 @@
 {
   "version": "v4_3_cohort_comparison_2026-10-26_locked_01",
-  "generated_utc": "2026-12-15T23:55:54Z",
+  "generated_utc": "2026-12-16T00:00:49Z",
   "protocol": "forward_only_from_bootstrap",
   "research_only": true,
   "orders_enabled": false,
@@ -18,6 +18,53 @@
   ],
   "by_symbol": {
     "BTC": {
+      "cohorts_started": 4,
+      "by_arm": {
+        "DIP_NEXT": {
+          "resolved_arm_count": 4,
+          "entered": 4,
+          "skipped_no_signal": 0,
+          "unavailable_entry": 0,
+          "24h_outcomes": 3,
+          "mean_24h_net_0_14pct": -1.70567
+        },
+        "WATCH_NEXT": {
+          "resolved_arm_count": 4,
+          "entered": 3,
+          "skipped_no_signal": 1,
+          "unavailable_entry": 0,
+          "24h_outcomes": 2,
+          "mean_24h_net_0_14pct": -2.62142
+        },
+        "CONFIRM_NEXT": {
+          "resolved_arm_count": 4,
+          "entered": 0,
+          "skipped_no_signal": 4,
+          "unavailable_entry": 0,
+          "24h_outcomes": 0,
+          "mean_24h_net_0_14pct": null
+        }
+      },
+      "paired_diagnostics": {
+        "WATCH_NEXT": {
+          "matched_cohorts": 2,
+          "mean_net_24h_difference_vs_dip_pp": 0.28093,
+          "skipped_confirmations_with_baseline_24h": 1,
+          "baseline_24h_mean_net_on_no_signal_cohorts": 0.68768,
+          "baseline_profitable_pct_on_no_signal_cohorts": 100.0,
+          "limitation": "Entry times differ; this is not a same-clock liquidation/stop-adjusted P&L comparison."
+        },
+        "CONFIRM_NEXT": {
+          "matched_cohorts": 0,
+          "mean_net_24h_difference_vs_dip_pp": null,
+          "skipped_confirmations_with_baseline_24h": 3,
+          "baseline_24h_mean_net_on_no_signal_cohorts": -1.70567,
+          "baseline_profitable_pct_on_no_signal_cohorts": 33.33,
+          "limitation": "Entry times differ; this is not a same-clock liquidation/stop-adjusted P&L comparison."
+        }
+      }
+    },
+    "ETH": {
       "cohorts_started": 5,
       "by_arm": {
         "DIP_NEXT": {
@@ -26,15 +73,15 @@
           "skipped_no_signal": 0,
           "unavailable_entry": 0,
           "24h_outcomes": 4,
-          "mean_24h_net_0_14pct": -2.38752
+          "mean_24h_net_0_14pct": -1.09718
         },
         "WATCH_NEXT": {
           "resolved_arm_count": 5,
-          "entered": 4,
-          "skipped_no_signal": 1,
+          "entered": 2,
+          "skipped_no_signal": 3,
           "unavailable_entry": 0,
-          "24h_outcomes": 3,
-          "mean_24h_net_0_14pct": -3.06229
+          "24h_outcomes": 1,
+          "mean_24h_net_0_14pct": -4.87895
         },
         "CONFIRM_NEXT": {
           "resolved_arm_count": 5,
@@ -47,66 +94,19 @@
       },
       "paired_diagnostics": {
         "WATCH_NEXT": {
-          "matched_cohorts": 3,
-          "mean_net_24h_difference_vs_dip_pp": 0.35212,
-          "skipped_confirmations_with_baseline_24h": 1,
-          "baseline_24h_mean_net_on_no_signal_cohorts": 0.69314,
-          "baseline_profitable_pct_on_no_signal_cohorts": 100.0,
+          "matched_cohorts": 1,
+          "mean_net_24h_difference_vs_dip_pp": 0.0,
+          "skipped_confirmations_with_baseline_24h": 3,
+          "baseline_24h_mean_net_on_no_signal_cohorts": 0.1634,
+          "baseline_profitable_pct_on_no_signal_cohorts": 66.67,
           "limitation": "Entry times differ; this is not a same-clock liquidation/stop-adjusted P&L comparison."
         },
         "CONFIRM_NEXT": {
           "matched_cohorts": 0,
           "mean_net_24h_difference_vs_dip_pp": null,
           "skipped_confirmations_with_baseline_24h": 4,
-          "baseline_24h_mean_net_on_no_signal_cohorts": -2.38752,
-          "baseline_profitable_pct_on_no_signal_cohorts": 25.0,
-          "limitation": "Entry times differ; this is not a same-clock liquidation/stop-adjusted P&L comparison."
-        }
-      }
-    },
-    "ETH": {
-      "cohorts_started": 6,
-      "by_arm": {
-        "DIP_NEXT": {
-          "resolved_arm_count": 6,
-          "entered": 6,
-          "skipped_no_signal": 0,
-          "unavailable_entry": 0,
-          "24h_outcomes": 5,
-          "mean_24h_net_0_14pct": -1.83264
-        },
-        "WATCH_NEXT": {
-          "resolved_arm_count": 6,
-          "entered": 4,
-          "skipped_no_signal": 2,
-          "unavailable_entry": 0,
-          "24h_outcomes": 3,
-          "mean_24h_net_0_14pct": -3.35826
-        },
-        "CONFIRM_NEXT": {
-          "resolved_arm_count": 6,
-          "entered": 0,
-          "skipped_no_signal": 6,
-          "unavailable_entry": 0,
-          "24h_outcomes": 0,
-          "mean_24h_net_0_14pct": null
-        }
-      },
-      "paired_diagnostics": {
-        "WATCH_NEXT": {
-          "matched_cohorts": 3,
-          "mean_net_24h_difference_vs_dip_pp": -0.17457,
-          "skipped_confirmations_with_baseline_24h": 2,
-          "baseline_24h_mean_net_on_no_signal_cohorts": 0.19395,
+          "baseline_24h_mean_net_on_no_signal_cohorts": -1.09718,
           "baseline_profitable_pct_on_no_signal_cohorts": 50.0,
-          "limitation": "Entry times differ; this is not a same-clock liquidation/stop-adjusted P&L comparison."
-        },
-        "CONFIRM_NEXT": {
-          "matched_cohorts": 0,
-          "mean_net_24h_difference_vs_dip_pp": null,
-          "skipped_confirmations_with_baseline_24h": 5,
-          "baseline_24h_mean_net_on_no_signal_cohorts": -1.83264,
-          "baseline_profitable_pct_on_no_signal_cohorts": 20.0,
           "limitation": "Entry times differ; this is not a same-clock liquidation/stop-adjusted P&L comparison."
         }
       }
@@ -124,8 +124,8 @@
   ],
   "status": "PROSPECTIVE_RESEARCH_ACTIVE",
   "inception_utc": "2026-10-26T04:58:54Z",
-  "new_cohorts": 0,
-  "new_arm_dispositions": 0,
-  "new_outcomes": 0,
-  "observation_snapshots_scanned": 1153
+  "new_cohorts": 2,
+  "new_arm_dispositions": 6,
+  "new_outcomes": 6,
+  "observation_snapshots_scanned": 961
 }
