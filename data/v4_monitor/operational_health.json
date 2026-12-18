@@ -1,22 +1,22 @@
 {
   "version": "v4_2_operational_observed_coverage_2026-10-29_01",
-  "audit_utc": "2026-12-18T02:55:36Z",
+  "audit_utc": "2026-12-18T03:00:50Z",
   "status": "BLOCKED",
-  "audit_run_id": "50213133440-1",
+  "audit_run_id": "50213773689-1",
   "trigger": {
     "event_name": "workflow_run",
-    "upstream_workflow": "BTC ETH Market Flow 15min"
+    "upstream_workflow": "BTC ETH Coinalyze Derivatives"
   },
-  "v4_monitor_generated_utc": "2026-12-18T02:55:30Z",
+  "v4_monitor_generated_utc": "2026-12-18T03:00:46Z",
   "observer_version": "v4_prospective_paper_2026-10-26_01",
-  "new_snapshots_saved": 2,
+  "new_snapshots_saved": 0,
   "new_paper_entries": 0,
   "new_forward_outcomes": 0,
   "sources": {
     "spot": {
       "status": "LOW_SCHEDULE_START_COVERAGE",
-      "observed_window_start_utc": "2026-12-17T01:25:36Z",
-      "observed_window_end_utc": "2026-12-18T01:25:36Z",
+      "observed_window_start_utc": "2026-12-17T01:30:50Z",
+      "observed_window_end_utc": "2026-12-18T01:30:50Z",
       "expected_slots": 96,
       "observed_scheduled_starts": 4,
       "approximate_start_coverage_pct": 4.17,
@@ -29,8 +29,8 @@
     },
     "derivatives": {
       "status": "LOW_SCHEDULE_START_COVERAGE",
-      "observed_window_start_utc": "2026-12-17T01:25:36Z",
-      "observed_window_end_utc": "2026-12-18T01:25:36Z",
+      "observed_window_start_utc": "2026-12-17T01:30:50Z",
+      "observed_window_end_utc": "2026-12-18T01:30:50Z",
       "expected_slots": 96,
       "observed_scheduled_starts": 5,
       "approximate_start_coverage_pct": 5.21,
@@ -46,11 +46,11 @@
     "BTC": {
       "status": "BLOCKED_OR_STALE",
       "model_state": "DATA_UNAVAILABLE",
-      "spot_bar_age_minutes": 0.61,
-      "futures_bar_age_minutes": 15.61,
-      "spot_collector_age_minutes": 0.39,
-      "derivatives_collector_age_minutes": 10.51,
-      "cross_source_end_skew_minutes": 15.0,
+      "spot_bar_age_minutes": 5.84,
+      "futures_bar_age_minutes": 5.84,
+      "spot_collector_age_minutes": 5.63,
+      "derivatives_collector_age_minutes": 0.46,
+      "cross_source_end_skew_minutes": 0.0,
       "failed_checks": [
         "usable_model_decision"
       ]
@@ -58,11 +58,11 @@
     "ETH": {
       "status": "BLOCKED_OR_STALE",
       "model_state": "DATA_UNAVAILABLE",
-      "spot_bar_age_minutes": 0.61,
-      "futures_bar_age_minutes": 15.61,
-      "spot_collector_age_minutes": 0.39,
-      "derivatives_collector_age_minutes": 10.51,
-      "cross_source_end_skew_minutes": 15.0,
+      "spot_bar_age_minutes": 5.84,
+      "futures_bar_age_minutes": 5.84,
+      "spot_collector_age_minutes": 5.63,
+      "derivatives_collector_age_minutes": 0.46,
+      "cross_source_end_skew_minutes": 0.0,
       "failed_checks": [
         "usable_model_decision"
       ]
@@ -71,8 +71,8 @@
   "observed_data_coverage": {
     "version": "observation_bins_20261029_01",
     "status": "VERIFIED",
-    "window_start_utc": "2026-12-17T02:30:00Z",
-    "window_end_utc": "2026-12-18T02:30:00Z",
+    "window_start_utc": "2026-12-17T02:45:00Z",
+    "window_end_utc": "2026-12-18T02:45:00Z",
     "maturity_minutes": 15,
     "slots_expected": 96,
     "goals_pct": {
@@ -83,52 +83,52 @@
       "BTC": {
         "observed_bins": 96,
         "spot_valid_bins": 94,
-        "structure_valid_bins": 83,
+        "structure_valid_bins": 82,
         "spot_coverage_pct": 97.92,
-        "structure_coverage_pct": 86.46,
+        "structure_coverage_pct": 85.42,
         "missing_spot_bins": 2,
-        "missing_structure_bins": 13,
+        "missing_structure_bins": 14,
         "structure_gap_reason_bin_counts": {
-          "futures_flow_not_verified": 7,
-          "futures_windows_misaligned": 5,
-          "invalid_futures_1h_end": 7,
-          "invalid_liquidations_1h": 2,
-          "liquidations_not_verified": 2,
-          "missing_core_features": 8,
+          "futures_flow_not_verified": 8,
+          "futures_windows_misaligned": 6,
+          "invalid_futures_1h_end": 8,
+          "invalid_liquidations_1h": 3,
+          "liquidations_not_verified": 3,
+          "missing_core_features": 9,
           "missing_futures_timestamp": 2,
-          "oi_not_verified": 5,
+          "oi_not_verified": 6,
           "stale_or_future_derivatives_generated": 1,
           "stale_or_future_futures": 2,
           "stale_or_future_futures_1h_end": 2,
           "unsynchronized_spot_futures": 5
         },
-        "last_spot_valid_bin_utc": "2026-12-18T02:15:00Z",
+        "last_spot_valid_bin_utc": "2026-12-18T02:30:00Z",
         "last_structure_valid_bin_utc": "2026-12-18T01:15:00Z",
         "structure_ready_is_not_absorption_proof": true
       },
       "ETH": {
         "observed_bins": 96,
         "spot_valid_bins": 94,
-        "structure_valid_bins": 83,
+        "structure_valid_bins": 82,
         "spot_coverage_pct": 97.92,
-        "structure_coverage_pct": 86.46,
+        "structure_coverage_pct": 85.42,
         "missing_spot_bins": 2,
-        "missing_structure_bins": 13,
+        "missing_structure_bins": 14,
         "structure_gap_reason_bin_counts": {
-          "futures_flow_not_verified": 7,
-          "futures_windows_misaligned": 5,
-          "invalid_futures_1h_end": 7,
-          "invalid_liquidations_1h": 2,
-          "liquidations_not_verified": 2,
-          "missing_core_features": 8,
+          "futures_flow_not_verified": 8,
+          "futures_windows_misaligned": 6,
+          "invalid_futures_1h_end": 8,
+          "invalid_liquidations_1h": 3,
+          "liquidations_not_verified": 3,
+          "missing_core_features": 9,
           "missing_futures_timestamp": 2,
-          "oi_not_verified": 5,
+          "oi_not_verified": 6,
           "stale_or_future_derivatives_generated": 1,
           "stale_or_future_futures": 2,
           "stale_or_future_futures_1h_end": 2,
           "unsynchronized_spot_futures": 5
         },
-        "last_spot_valid_bin_utc": "2026-12-18T02:15:00Z",
+        "last_spot_valid_bin_utc": "2026-12-18T02:30:00Z",
         "last_structure_valid_bin_utc": "2026-12-18T01:15:00Z",
         "structure_ready_is_not_absorption_proof": true
       }
