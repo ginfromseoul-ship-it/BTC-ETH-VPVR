@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T05:45:13Z",
+  "generated_utc": "2026-12-18T06:00:21Z",
   "source": "Coinalyze public market data API",
   "docs": "https://api.coinalyze.net/v1/doc/",
   "note": "Venue-specific Binance USDT perpetuals. No cross-exchange aggregation.",
@@ -13,7 +13,7 @@
       "quality": {
         "open_interest": "ok",
         "liquidations": "unavailable",
-        "futures_flow": "ok",
+        "futures_flow": "unavailable",
         "funding": "ok"
       },
       "errors": {},
@@ -35,12 +35,12 @@
           }
         },
         "source": "Coinalyze Binance USDT perpetual open-interest-history",
-        "history_asof_utc": "2026-12-18T05:45:00Z",
-        "last_history_open_interest_native": 112536.573,
-        "last_history_open_interest_usd": 5039353977.9681,
-        "current_native": 112536.573,
-        "current_usd": 5039365231.625401,
-        "current_asof_utc": "2026-12-18T05:45:14.588000Z"
+        "history_asof_utc": "2026-12-18T06:00:00Z",
+        "last_history_open_interest_native": 112555.999,
+        "last_history_open_interest_usd": 5042542521.999701,
+        "current_native": 112555.999,
+        "current_usd": 5042531266.399799,
+        "current_asof_utc": "2026-12-18T06:00:22.340000Z"
       },
       "liquidations": {
         "status": "unavailable",
@@ -50,7 +50,7 @@
             "status": "unavailable",
             "reason": "No complete contiguous vendor liquidation bins, without zero imputation",
             "checks": [
-              "15min: missing bins",
+              "15min: latest complete bin too old",
               "1hour: latest complete bin too old"
             ]
           },
@@ -58,7 +58,7 @@
             "status": "unavailable",
             "reason": "No complete contiguous vendor liquidation bins, without zero imputation",
             "checks": [
-              "15min: missing bins",
+              "15min: latest complete bin too old",
               "1hour: latest complete bin too old",
               "4hour: latest complete bin too old"
             ]
@@ -79,29 +79,16 @@
         "limitations": "Time windows are bucket-aligned, not necessarily rolling to request time. Vendor figures may omit some liquidations."
       },
       "futures_flow": {
-        "status": "ok",
+        "status": "unavailable",
         "source": "Coinalyze Binance USDT perpetual OHLCV",
         "method": "5m volume v and buy volume bv; sell volume=v-bv; not raw tick reconstruction",
-        "windows": {
-          "1h": {
-            "status": "unavailable",
-            "reason": "missing contiguous bars"
-          },
-          "4h": {
-            "status": "unavailable",
-            "reason": "missing contiguous bars"
-          },
-          "24h": {
-            "status": "unavailable",
-            "reason": "missing contiguous bars"
-          }
-        },
-        "last_complete_utc": "2026-12-18T05:40:00Z"
+        "windows": {},
+        "reason": "5m candles missing/stale"
       },
       "funding": {
         "status": "ok",
         "value": 0.003652,
-        "updated_utc": "2026-12-18T05:45:09.704000Z"
+        "updated_utc": "2026-12-18T06:00:21.827000Z"
       }
     },
     "ETH": {
@@ -113,7 +100,7 @@
       "quality": {
         "open_interest": "ok",
         "liquidations": "unavailable",
-        "futures_flow": "ok",
+        "futures_flow": "unavailable",
         "funding": "ok"
       },
       "errors": {},
@@ -135,12 +122,12 @@
           }
         },
         "source": "Coinalyze Binance USDT perpetual open-interest-history",
-        "history_asof_utc": "2026-12-18T05:45:00Z",
-        "last_history_open_interest_native": 2789233.892,
-        "last_history_open_interest_usd": 3992202577.2806797,
-        "current_native": 2789233.892,
-        "current_usd": 3991839976.87472,
-        "current_asof_utc": "2026-12-18T05:45:10.745000Z"
+        "history_asof_utc": "2026-12-18T06:00:00Z",
+        "last_history_open_interest_native": 2788448.775,
+        "last_history_open_interest_usd": 3992138457.70425,
+        "current_native": 2788448.775,
+        "current_usd": 3992110573.2165003,
+        "current_asof_utc": "2026-12-18T06:00:21.820000Z"
       },
       "liquidations": {
         "status": "unavailable",
@@ -150,7 +137,7 @@
             "status": "unavailable",
             "reason": "No complete contiguous vendor liquidation bins, without zero imputation",
             "checks": [
-              "15min: missing bins",
+              "15min: latest complete bin too old",
               "1hour: latest complete bin too old"
             ]
           },
@@ -179,29 +166,16 @@
         "limitations": "Time windows are bucket-aligned, not necessarily rolling to request time. Vendor figures may omit some liquidations."
       },
       "futures_flow": {
-        "status": "ok",
+        "status": "unavailable",
         "source": "Coinalyze Binance USDT perpetual OHLCV",
         "method": "5m volume v and buy volume bv; sell volume=v-bv; not raw tick reconstruction",
-        "windows": {
-          "1h": {
-            "status": "unavailable",
-            "reason": "missing contiguous bars"
-          },
-          "4h": {
-            "status": "unavailable",
-            "reason": "missing contiguous bars"
-          },
-          "24h": {
-            "status": "unavailable",
-            "reason": "missing contiguous bars"
-          }
-        },
-        "last_complete_utc": "2026-12-18T05:40:00Z"
+        "windows": {},
+        "reason": "5m candles missing/stale"
       },
       "funding": {
         "status": "ok",
         "value": 0.01,
-        "updated_utc": "2026-12-18T05:45:10.755000Z"
+        "updated_utc": "2026-12-18T06:00:21.828000Z"
       }
     }
   },
