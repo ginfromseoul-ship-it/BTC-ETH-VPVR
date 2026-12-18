@@ -1,13 +1,13 @@
 {
   "version": "v4_2_operational_observed_coverage_2026-10-29_01",
-  "audit_utc": "2026-12-18T19:55:52Z",
-  "status": "DEGRADED_SPOT_OBSERVATIONS",
-  "audit_run_id": "50376460486-1",
+  "audit_utc": "2026-12-18T20:11:08Z",
+  "status": "BLOCKED",
+  "audit_run_id": "50378913378-1",
   "trigger": {
     "event_name": "workflow_run",
     "upstream_workflow": "BTC ETH Market Flow 15min"
   },
-  "v4_monitor_generated_utc": "2026-12-18T19:55:48Z",
+  "v4_monitor_generated_utc": "2026-12-18T20:11:03Z",
   "observer_version": "v4_prospective_paper_2026-10-26_01",
   "new_snapshots_saved": 2,
   "new_paper_entries": 0,
@@ -15,8 +15,8 @@
   "sources": {
     "spot": {
       "status": "LOW_SCHEDULE_START_COVERAGE",
-      "observed_window_start_utc": "2026-12-17T18:25:52Z",
-      "observed_window_end_utc": "2026-12-18T18:25:52Z",
+      "observed_window_start_utc": "2026-12-17T18:41:08Z",
+      "observed_window_end_utc": "2026-12-18T18:41:08Z",
       "expected_slots": 96,
       "observed_scheduled_starts": 5,
       "approximate_start_coverage_pct": 5.21,
@@ -29,8 +29,8 @@
     },
     "derivatives": {
       "status": "LOW_SCHEDULE_START_COVERAGE",
-      "observed_window_start_utc": "2026-12-17T18:25:52Z",
-      "observed_window_end_utc": "2026-12-18T18:25:52Z",
+      "observed_window_start_utc": "2026-12-17T18:41:08Z",
+      "observed_window_end_utc": "2026-12-18T18:41:08Z",
       "expected_slots": 96,
       "observed_scheduled_starts": 5,
       "approximate_start_coverage_pct": 5.21,
@@ -44,31 +44,37 @@
   },
   "assets": {
     "BTC": {
-      "status": "FRESH_AND_USABLE",
-      "model_state": "NO_DOWNTURN_SETUP",
-      "spot_bar_age_minutes": 0.88,
-      "futures_bar_age_minutes": 5.88,
-      "spot_collector_age_minutes": 0.53,
-      "derivatives_collector_age_minutes": 4.24,
-      "cross_source_end_skew_minutes": 5.0,
-      "failed_checks": []
+      "status": "BLOCKED_OR_STALE",
+      "model_state": "DATA_UNAVAILABLE",
+      "spot_bar_age_minutes": 1.13,
+      "futures_bar_age_minutes": 21.13,
+      "spot_collector_age_minutes": 0.49,
+      "derivatives_collector_age_minutes": 19.5,
+      "cross_source_end_skew_minutes": 20.0,
+      "failed_checks": [
+        "cross_source_bar_skew_ok",
+        "usable_model_decision"
+      ]
     },
     "ETH": {
-      "status": "FRESH_AND_USABLE",
-      "model_state": "NO_DOWNTURN_SETUP",
-      "spot_bar_age_minutes": 0.88,
-      "futures_bar_age_minutes": 5.88,
-      "spot_collector_age_minutes": 0.53,
-      "derivatives_collector_age_minutes": 4.24,
-      "cross_source_end_skew_minutes": 5.0,
-      "failed_checks": []
+      "status": "BLOCKED_OR_STALE",
+      "model_state": "DATA_UNAVAILABLE",
+      "spot_bar_age_minutes": 1.13,
+      "futures_bar_age_minutes": 21.13,
+      "spot_collector_age_minutes": 0.49,
+      "derivatives_collector_age_minutes": 19.5,
+      "cross_source_end_skew_minutes": 20.0,
+      "failed_checks": [
+        "cross_source_bar_skew_ok",
+        "usable_model_decision"
+      ]
     }
   },
   "observed_data_coverage": {
     "version": "observation_bins_20261029_01",
     "status": "VERIFIED",
-    "window_start_utc": "2026-12-17T19:30:00Z",
-    "window_end_utc": "2026-12-18T19:30:00Z",
+    "window_start_utc": "2026-12-17T19:45:00Z",
+    "window_end_utc": "2026-12-18T19:45:00Z",
     "maturity_minutes": 15,
     "slots_expected": 96,
     "goals_pct": {
@@ -100,8 +106,8 @@
           "stale_or_future_oi_history": 10,
           "unsynchronized_spot_futures": 20
         },
-        "last_spot_valid_bin_utc": "2026-12-18T19:15:00Z",
-        "last_structure_valid_bin_utc": "2026-12-18T19:15:00Z",
+        "last_spot_valid_bin_utc": "2026-12-18T19:30:00Z",
+        "last_structure_valid_bin_utc": "2026-12-18T19:30:00Z",
         "structure_ready_is_not_absorption_proof": true
       },
       "ETH": {
@@ -128,8 +134,8 @@
           "stale_or_future_oi_history": 10,
           "unsynchronized_spot_futures": 20
         },
-        "last_spot_valid_bin_utc": "2026-12-18T19:15:00Z",
-        "last_structure_valid_bin_utc": "2026-12-18T19:15:00Z",
+        "last_spot_valid_bin_utc": "2026-12-18T19:30:00Z",
+        "last_structure_valid_bin_utc": "2026-12-18T19:30:00Z",
         "structure_ready_is_not_absorption_proof": true
       }
     },
