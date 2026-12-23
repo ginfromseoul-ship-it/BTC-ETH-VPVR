@@ -1,13 +1,13 @@
 {
   "version": "v4_2_operational_observed_coverage_2026-10-29_01",
-  "audit_utc": "2026-12-23T22:17:20Z",
-  "status": "OPERATING_NORMALLY",
-  "audit_run_id": "51451312472-1",
+  "audit_utc": "2026-12-23T22:25:51Z",
+  "status": "BLOCKED",
+  "audit_run_id": "51452871628-1",
   "trigger": {
     "event_name": "workflow_run",
-    "upstream_workflow": "BTC ETH Market Flow 15min"
+    "upstream_workflow": null
   },
-  "v4_monitor_generated_utc": "2026-12-23T22:17:16Z",
+  "v4_monitor_generated_utc": "2026-12-23T22:25:51Z",
   "observer_version": "v4_prospective_paper_2026-10-26_01",
   "new_snapshots_saved": 2,
   "new_paper_entries": 0,
@@ -15,8 +15,8 @@
   "sources": {
     "spot": {
       "status": "LOW_SCHEDULE_START_COVERAGE",
-      "observed_window_start_utc": "2026-12-22T20:47:20Z",
-      "observed_window_end_utc": "2026-12-23T20:47:20Z",
+      "observed_window_start_utc": "2026-12-22T20:55:51Z",
+      "observed_window_end_utc": "2026-12-23T20:55:51Z",
       "expected_slots": 96,
       "observed_scheduled_starts": 4,
       "approximate_start_coverage_pct": 4.17,
@@ -29,8 +29,8 @@
     },
     "derivatives": {
       "status": "LOW_SCHEDULE_START_COVERAGE",
-      "observed_window_start_utc": "2026-12-22T20:47:20Z",
-      "observed_window_end_utc": "2026-12-23T20:47:20Z",
+      "observed_window_start_utc": "2026-12-22T20:55:51Z",
+      "observed_window_end_utc": "2026-12-23T20:55:51Z",
       "expected_slots": 96,
       "observed_scheduled_starts": 4,
       "approximate_start_coverage_pct": 4.17,
@@ -44,24 +44,30 @@
   },
   "assets": {
     "BTC": {
-      "status": "FRESH_AND_USABLE",
-      "model_state": "NO_DOWNTURN_SETUP",
-      "spot_bar_age_minutes": 2.35,
-      "futures_bar_age_minutes": 12.35,
-      "spot_collector_age_minutes": 0.46,
-      "derivatives_collector_age_minutes": 8.73,
-      "cross_source_end_skew_minutes": 10.0,
-      "failed_checks": []
+      "status": "BLOCKED_OR_STALE",
+      "model_state": "DATA_UNAVAILABLE",
+      "spot_bar_age_minutes": 0.85,
+      "futures_bar_age_minutes": 20.85,
+      "spot_collector_age_minutes": 0.52,
+      "derivatives_collector_age_minutes": 17.23,
+      "cross_source_end_skew_minutes": 20.0,
+      "failed_checks": [
+        "cross_source_bar_skew_ok",
+        "usable_model_decision"
+      ]
     },
     "ETH": {
-      "status": "FRESH_AND_USABLE",
-      "model_state": "NO_DOWNTURN_SETUP",
-      "spot_bar_age_minutes": 2.35,
-      "futures_bar_age_minutes": 12.35,
-      "spot_collector_age_minutes": 0.46,
-      "derivatives_collector_age_minutes": 8.73,
-      "cross_source_end_skew_minutes": 10.0,
-      "failed_checks": []
+      "status": "BLOCKED_OR_STALE",
+      "model_state": "DATA_UNAVAILABLE",
+      "spot_bar_age_minutes": 0.85,
+      "futures_bar_age_minutes": 20.85,
+      "spot_collector_age_minutes": 0.52,
+      "derivatives_collector_age_minutes": 17.23,
+      "cross_source_end_skew_minutes": 20.0,
+      "failed_checks": [
+        "cross_source_bar_skew_ok",
+        "usable_model_decision"
+      ]
     }
   },
   "observed_data_coverage": {
