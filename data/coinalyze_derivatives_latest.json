@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T20:00:30Z",
+  "generated_utc": "2026-12-26T20:15:24Z",
   "source": "Coinalyze public market data API",
   "docs": "https://api.coinalyze.net/v1/doc/",
   "note": "Venue-specific Binance USDT perpetuals. No cross-exchange aggregation.",
@@ -12,7 +12,7 @@
       "oi_liquidation_volume_denomination": "BASE_ASSET",
       "quality": {
         "open_interest": "ok",
-        "liquidations": "partial",
+        "liquidations": "ok",
         "futures_flow": "ok",
         "funding": "ok"
       },
@@ -23,84 +23,82 @@
         "changes": {
           "1h": {
             "status": "ok",
-            "start_utc": "2026-12-26T19:00:00Z",
-            "native_units_delta": -18.014,
-            "native_units_pct": -0.0154,
-            "usd_notional_delta": -2749217.25,
-            "usd_notional_pct": -0.0476,
+            "start_utc": "2026-12-26T19:15:00Z",
+            "native_units_delta": -158.967,
+            "native_units_pct": -0.136,
+            "usd_notional_delta": -20218207.24,
+            "usd_notional_pct": -0.3499,
             "note": "USD OI moves with price and position count; not all change is new leverage"
           },
           "4h": {
             "status": "ok",
-            "start_utc": "2026-12-26T16:00:00Z",
-            "native_units_delta": -238.526,
-            "native_units_pct": -0.2037,
-            "usd_notional_delta": 3091305.44,
-            "usd_notional_pct": 0.0535,
+            "start_utc": "2026-12-26T16:15:00Z",
+            "native_units_delta": -521.564,
+            "native_units_pct": -0.445,
+            "usd_notional_delta": -21151228.31,
+            "usd_notional_pct": -0.366,
             "note": "USD OI moves with price and position count; not all change is new leverage"
           },
           "24h": {
             "status": "ok",
-            "start_utc": "2026-12-25T20:00:00Z",
-            "native_units_delta": 1020.115,
-            "native_units_pct": 0.8805,
-            "usd_notional_delta": 63146496.52,
-            "usd_notional_pct": 1.1049,
+            "start_utc": "2026-12-25T20:15:00Z",
+            "native_units_delta": 656.326,
+            "native_units_pct": 0.5656,
+            "usd_notional_delta": 32174717.56,
+            "usd_notional_pct": 0.5619,
             "note": "USD OI moves with price and position count; not all change is new leverage"
           }
         },
         "source": "Coinalyze Binance USDT perpetual open-interest-history",
-        "history_asof_utc": "2026-12-26T20:00:00Z",
-        "last_history_open_interest_native": 116871.989,
-        "last_history_open_interest_usd": 5778501752.127,
-        "current_native": 116871.989,
-        "current_usd": 5778501752.127,
-        "current_asof_utc": "2026-12-26T20:00:30.404000Z"
+        "history_asof_utc": "2026-12-26T20:15:00Z",
+        "last_history_open_interest_native": 116693.386,
+        "last_history_open_interest_usd": 5757733350.6102,
+        "current_native": 116693.386,
+        "current_usd": 5757966737.382199,
+        "current_asof_utc": "2026-12-26T20:15:25.271000Z"
       },
       "liquidations": {
-        "status": "partial",
+        "status": "ok",
         "unit": "USD",
         "windows": {
           "1h": {
             "status": "ok",
-            "start_utc": "2026-12-26T18:00:00Z",
-            "end_utc": "2026-12-26T19:00:00Z",
+            "start_utc": "2026-12-26T19:00:00Z",
+            "end_utc": "2026-12-26T20:00:00Z",
             "source_interval": "1hour",
-            "age_seconds_at_collection": 3630,
+            "age_seconds_at_collection": 924,
             "is_bucket_aligned": true,
-            "long_liquidations_usd": 49.61,
-            "short_liquidations_usd": 804526.33,
-            "total_liquidations_usd": 804575.93,
-            "carried_forward_from_prior_verified_report": true,
-            "original_verification_report_utc": "2026-12-26T19:45:11Z",
-            "carried_forward_at_utc": "2026-12-26T20:00:30Z",
-            "data_freshness_note": "Previously verified vendor 1h interval; not a current rolling-hour estimate"
+            "long_liquidations_usd": 108852.04,
+            "short_liquidations_usd": 29934.31,
+            "total_liquidations_usd": 138786.35
           },
           "4h": {
-            "status": "unavailable",
-            "reason": "No complete contiguous vendor liquidation bins, without zero imputation",
-            "checks": [
-              "15min: missing bins",
-              "1hour: latest complete bin too old",
-              "4hour: latest complete bin too old"
-            ]
+            "status": "ok",
+            "start_utc": "2026-12-26T16:00:00Z",
+            "end_utc": "2026-12-26T20:00:00Z",
+            "source_interval": "1hour",
+            "age_seconds_at_collection": 924,
+            "is_bucket_aligned": true,
+            "long_liquidations_usd": 168998.25,
+            "short_liquidations_usd": 859686.19,
+            "total_liquidations_usd": 1028684.45
           },
           "24h": {
             "status": "ok",
-            "start_utc": "2026-12-25T18:00:00Z",
-            "end_utc": "2026-12-26T18:00:00Z",
-            "source_interval": "6hour",
-            "age_seconds_at_collection": 7230,
+            "start_utc": "2026-12-25T20:00:00Z",
+            "end_utc": "2026-12-26T20:00:00Z",
+            "source_interval": "1hour",
+            "age_seconds_at_collection": 924,
             "is_bucket_aligned": true,
-            "long_liquidations_usd": 11760348.63,
-            "short_liquidations_usd": 11212702.71,
-            "total_liquidations_usd": 22973051.33
+            "long_liquidations_usd": 11860329.2,
+            "short_liquidations_usd": 11908476.89,
+            "total_liquidations_usd": 23768806.08
           }
         },
         "source": "Coinalyze reported Binance long/short liquidation aggregates",
         "method": "Vendor-native 15min/1hour/4hour/6hour closed UTC bins; no zero filling",
         "limitations": "Time windows are bucket-aligned, not necessarily rolling to request time. Vendor figures may omit some liquidations.",
-        "last_complete_data_utc": "2026-12-26T19:00:00Z"
+        "last_complete_data_utc": "2026-12-26T20:00:00Z"
       },
       "futures_flow": {
         "status": "ok",
@@ -109,44 +107,44 @@
         "windows": {
           "1h": {
             "status": "ok",
-            "start_utc": "2026-12-26T18:55:00Z",
-            "end_utc": "2026-12-26T19:55:00Z",
-            "taker_buy_native_volume": 1641.514,
-            "taker_sell_native_volume": 2215.3,
-            "cvd_delta_native_volume": -573.786,
-            "taker_buy_share_pct": 42.561,
+            "start_utc": "2026-12-26T19:10:00Z",
+            "end_utc": "2026-12-26T20:10:00Z",
+            "taker_buy_native_volume": 1285.599,
+            "taker_sell_native_volume": 1556.222,
+            "cvd_delta_native_volume": -270.623,
+            "taker_buy_share_pct": 45.239,
             "quote_usd_delta": null,
             "note": "Native trade volume, not automatically USD"
           },
           "4h": {
             "status": "ok",
-            "start_utc": "2026-12-26T15:55:00Z",
-            "end_utc": "2026-12-26T19:55:00Z",
-            "taker_buy_native_volume": 8774.852,
-            "taker_sell_native_volume": 8686.711,
-            "cvd_delta_native_volume": 88.141,
-            "taker_buy_share_pct": 50.252,
+            "start_utc": "2026-12-26T16:10:00Z",
+            "end_utc": "2026-12-26T20:10:00Z",
+            "taker_buy_native_volume": 8674.742,
+            "taker_sell_native_volume": 8869.271,
+            "cvd_delta_native_volume": -194.529,
+            "taker_buy_share_pct": 49.446,
             "quote_usd_delta": null,
             "note": "Native trade volume, not automatically USD"
           },
           "24h": {
             "status": "ok",
-            "start_utc": "2026-12-25T19:55:00Z",
-            "end_utc": "2026-12-26T19:55:00Z",
-            "taker_buy_native_volume": 84365.904,
-            "taker_sell_native_volume": 81943.533,
-            "cvd_delta_native_volume": 2422.371,
-            "taker_buy_share_pct": 50.728,
+            "start_utc": "2026-12-25T20:10:00Z",
+            "end_utc": "2026-12-26T20:10:00Z",
+            "taker_buy_native_volume": 84425.079,
+            "taker_sell_native_volume": 82298.059,
+            "cvd_delta_native_volume": 2127.02,
+            "taker_buy_share_pct": 50.638,
             "quote_usd_delta": null,
             "note": "Native trade volume, not automatically USD"
           }
         },
-        "last_complete_utc": "2026-12-26T19:55:00Z"
+        "last_complete_utc": "2026-12-26T20:10:00Z"
       },
       "funding": {
         "status": "ok",
         "value": 0.0019,
-        "updated_utc": "2026-12-26T20:00:32.131000Z"
+        "updated_utc": "2026-12-26T20:15:22.798000Z"
       }
     },
     "ETH": {
@@ -157,7 +155,7 @@
       "oi_liquidation_volume_denomination": "BASE_ASSET",
       "quality": {
         "open_interest": "ok",
-        "liquidations": "partial",
+        "liquidations": "ok",
         "futures_flow": "ok",
         "funding": "ok"
       },
@@ -168,80 +166,82 @@
         "changes": {
           "1h": {
             "status": "ok",
-            "start_utc": "2026-12-26T19:00:00Z",
-            "native_units_delta": -1047.492,
-            "native_units_pct": -0.0379,
-            "usd_notional_delta": 2678849.46,
-            "usd_notional_pct": 0.0615,
+            "start_utc": "2026-12-26T19:15:00Z",
+            "native_units_delta": 3894.336,
+            "native_units_pct": 0.1412,
+            "usd_notional_delta": -5784549.29,
+            "usd_notional_pct": -0.1328,
             "note": "USD OI moves with price and position count; not all change is new leverage"
           },
           "4h": {
             "status": "ok",
-            "start_utc": "2026-12-26T16:00:00Z",
-            "native_units_delta": -1705.945,
-            "native_units_pct": -0.0618,
-            "usd_notional_delta": 13953273.78,
-            "usd_notional_pct": 0.3212,
+            "start_utc": "2026-12-26T16:15:00Z",
+            "native_units_delta": -1170.29,
+            "native_units_pct": -0.0423,
+            "usd_notional_delta": -1898353.85,
+            "usd_notional_pct": -0.0436,
             "note": "USD OI moves with price and position count; not all change is new leverage"
           },
           "24h": {
             "status": "ok",
-            "start_utc": "2026-12-25T20:00:00Z",
-            "native_units_delta": -28739.176,
-            "native_units_pct": -1.0308,
-            "usd_notional_delta": -29284549.1,
-            "usd_notional_pct": -0.6674,
+            "start_utc": "2026-12-25T20:15:00Z",
+            "native_units_delta": -24815.576,
+            "native_units_pct": -0.8903,
+            "usd_notional_delta": -37297842.94,
+            "usd_notional_pct": -0.85,
             "note": "USD OI moves with price and position count; not all change is new leverage"
           }
         },
         "source": "Coinalyze Binance USDT perpetual open-interest-history",
-        "history_asof_utc": "2026-12-26T20:00:00Z",
-        "last_history_open_interest_native": 2759176.472,
-        "last_history_open_interest_usd": 4358615889.28896,
-        "current_native": 2759176.472,
-        "current_usd": 4358615889.28896,
-        "current_asof_utc": "2026-12-26T20:00:31.407000Z"
+        "history_asof_utc": "2026-12-26T20:15:00Z",
+        "last_history_open_interest_native": 2762621.214,
+        "last_history_open_interest_usd": 4350824523.71646,
+        "current_native": 2762621.214,
+        "current_usd": 4351321795.53498,
+        "current_asof_utc": "2026-12-26T20:15:25.274000Z"
       },
       "liquidations": {
-        "status": "partial",
+        "status": "ok",
         "unit": "USD",
         "windows": {
           "1h": {
             "status": "ok",
-            "start_utc": "2026-12-26T18:30:00Z",
-            "end_utc": "2026-12-26T19:30:00Z",
-            "source_interval": "15min",
-            "age_seconds_at_collection": 1830,
+            "start_utc": "2026-12-26T19:00:00Z",
+            "end_utc": "2026-12-26T20:00:00Z",
+            "source_interval": "1hour",
+            "age_seconds_at_collection": 924,
             "is_bucket_aligned": true,
-            "long_liquidations_usd": 342228.83,
-            "short_liquidations_usd": 4311.98,
-            "total_liquidations_usd": 346540.81
+            "long_liquidations_usd": 339941.27,
+            "short_liquidations_usd": 4315.34,
+            "total_liquidations_usd": 344256.6
           },
           "4h": {
-            "status": "unavailable",
-            "reason": "No complete contiguous vendor liquidation bins, without zero imputation",
-            "checks": [
-              "15min: missing bins",
-              "1hour: latest complete bin too old",
-              "4hour: latest complete bin too old"
-            ]
+            "status": "ok",
+            "start_utc": "2026-12-26T16:00:00Z",
+            "end_utc": "2026-12-26T20:00:00Z",
+            "source_interval": "1hour",
+            "age_seconds_at_collection": 924,
+            "is_bucket_aligned": true,
+            "long_liquidations_usd": 347908.44,
+            "short_liquidations_usd": 1410143.96,
+            "total_liquidations_usd": 1758052.4
           },
           "24h": {
             "status": "ok",
-            "start_utc": "2026-12-25T18:00:00Z",
-            "end_utc": "2026-12-26T18:00:00Z",
-            "source_interval": "6hour",
-            "age_seconds_at_collection": 7230,
+            "start_utc": "2026-12-25T20:00:00Z",
+            "end_utc": "2026-12-26T20:00:00Z",
+            "source_interval": "1hour",
+            "age_seconds_at_collection": 924,
             "is_bucket_aligned": true,
-            "long_liquidations_usd": 4166169.72,
-            "short_liquidations_usd": 5033254.12,
-            "total_liquidations_usd": 9199423.83
+            "long_liquidations_usd": 4507440.41,
+            "short_liquidations_usd": 6269901.17,
+            "total_liquidations_usd": 10777341.58
           }
         },
         "source": "Coinalyze reported Binance long/short liquidation aggregates",
         "method": "Vendor-native 15min/1hour/4hour/6hour closed UTC bins; no zero filling",
         "limitations": "Time windows are bucket-aligned, not necessarily rolling to request time. Vendor figures may omit some liquidations.",
-        "last_complete_data_utc": "2026-12-26T19:30:00Z"
+        "last_complete_data_utc": "2026-12-26T20:00:00Z"
       },
       "futures_flow": {
         "status": "ok",
@@ -250,48 +250,48 @@
         "windows": {
           "1h": {
             "status": "ok",
-            "start_utc": "2026-12-26T18:55:00Z",
-            "end_utc": "2026-12-26T19:55:00Z",
-            "taker_buy_native_volume": 31814.433,
-            "taker_sell_native_volume": 39913.074,
-            "cvd_delta_native_volume": -8098.641,
-            "taker_buy_share_pct": 44.355,
+            "start_utc": "2026-12-26T19:10:00Z",
+            "end_utc": "2026-12-26T20:10:00Z",
+            "taker_buy_native_volume": 21077.939,
+            "taker_sell_native_volume": 24414.863,
+            "cvd_delta_native_volume": -3336.924,
+            "taker_buy_share_pct": 46.332,
             "quote_usd_delta": null,
             "note": "Native trade volume, not automatically USD"
           },
           "4h": {
             "status": "ok",
-            "start_utc": "2026-12-26T15:55:00Z",
-            "end_utc": "2026-12-26T19:55:00Z",
-            "taker_buy_native_volume": 168125.243,
-            "taker_sell_native_volume": 158575.517,
-            "cvd_delta_native_volume": 9549.726,
-            "taker_buy_share_pct": 51.462,
+            "start_utc": "2026-12-26T16:10:00Z",
+            "end_utc": "2026-12-26T20:10:00Z",
+            "taker_buy_native_volume": 164071.815,
+            "taker_sell_native_volume": 160224.147,
+            "cvd_delta_native_volume": 3847.668,
+            "taker_buy_share_pct": 50.593,
             "quote_usd_delta": null,
             "note": "Native trade volume, not automatically USD"
           },
           "24h": {
             "status": "ok",
-            "start_utc": "2026-12-25T19:55:00Z",
-            "end_utc": "2026-12-26T19:55:00Z",
-            "taker_buy_native_volume": 1566746.223,
-            "taker_sell_native_volume": 1538526.257,
-            "cvd_delta_native_volume": 28219.966,
-            "taker_buy_share_pct": 50.454,
+            "start_utc": "2026-12-25T20:10:00Z",
+            "end_utc": "2026-12-26T20:10:00Z",
+            "taker_buy_native_volume": 1560341.553,
+            "taker_sell_native_volume": 1541041.26,
+            "cvd_delta_native_volume": 19300.293,
+            "taker_buy_share_pct": 50.311,
             "quote_usd_delta": null,
             "note": "Native trade volume, not automatically USD"
           }
         },
-        "last_complete_utc": "2026-12-26T19:55:00Z"
+        "last_complete_utc": "2026-12-26T20:10:00Z"
       },
       "funding": {
         "status": "ok",
         "value": 0.001894,
-        "updated_utc": "2026-12-26T20:00:28.279000Z"
+        "updated_utc": "2026-12-26T20:15:24.274000Z"
       }
     }
   },
-  "quality_status": "partial",
+  "quality_status": "complete",
   "limitations": [
     "Coinalyze liquidation bars are reported aggregates, not a future liquidation heatmap. Coarse bins may be hours behind; inspect their end timestamps.",
     "OI changes do not identify which side initiated new positions.",
