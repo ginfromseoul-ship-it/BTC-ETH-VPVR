@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-26T01:18:04Z",
+  "generated_utc": "2026-12-27T00:55:21Z",
   "schema_version": 2,
   "status": "failed",
   "database_export": "GitHub Actions artifact btc-eth-market-research-v2, 7 day retention",
@@ -8,45 +8,45 @@
   "missingness_policy": "Missing Binance OI stays NULL. Never carry forward missing 5m OI, and do not substitute Coinalyze OI; actual funding stays separate from provider estimate.",
   "source_time_semantics": "Binance OI t is observation end; Binance funding t is settlement event time; research row end_t is decision-candle close.",
   "backtest_limit": "No historical liquidation orderbook reconstruction; exchange corrections and vendor publication lag not independently audited.",
-  "source_files": 1632,
-  "source_sha256": "b331a990ecfc2d93d3b59252972a655e79df4ddf0e63baf3a723fae8a9a37f43",
+  "source_files": 1634,
+  "source_sha256": "e70ec38bcd185fd8f14ce5c3af8341535ba1751b87ab1354f140c04bea659b8f",
   "coverage": {
     "BTC": {
       "spot_5m": {
-        "observed": 234978,
+        "observed": 235296,
         "first_utc": "2024-10-01T00:00:00Z",
-        "last_utc": "2026-12-25T21:25:00Z",
-        "expected_in_observed_span": 234978,
+        "last_utc": "2026-12-26T23:55:00Z",
+        "expected_in_observed_span": 235296,
         "missing_in_span": 0,
         "coverage_pct": 100.0
       },
       "futures_5m": {
-        "observed": 234972,
+        "observed": 235290,
         "first_utc": "2024-10-01T00:00:00Z",
-        "last_utc": "2026-12-25T21:25:00Z",
-        "expected_in_observed_span": 234978,
+        "last_utc": "2026-12-26T23:55:00Z",
+        "expected_in_observed_span": 235296,
         "missing_in_span": 6,
-        "coverage_pct": 99.9974
+        "coverage_pct": 99.9975
       },
       "oi_15m": {
-        "observed": 6311,
+        "observed": 6417,
         "first_utc": "2026-10-21T03:45:00Z",
-        "last_utc": "2026-12-25T21:15:00Z"
+        "last_utc": "2026-12-26T23:45:00Z"
       },
       "liquidations_15m": {
-        "observed": 5851,
+        "observed": 5938,
         "first_utc": "2026-10-21T04:30:00Z",
-        "last_utc": "2026-12-25T21:15:00Z"
+        "last_utc": "2026-12-26T23:45:00Z"
       },
       "liquidations_1h": {
-        "observed": 1575,
+        "observed": 1602,
         "first_utc": "2026-10-21T04:00:00Z",
-        "last_utc": "2026-12-25T20:00:00Z"
+        "last_utc": "2026-12-26T23:00:00Z"
       },
       "funding_1h": {
-        "observed": 1577,
+        "observed": 1604,
         "first_utc": "2026-10-21T04:00:00Z",
-        "last_utc": "2026-12-25T20:00:00Z"
+        "last_utc": "2026-12-26T23:00:00Z"
       },
       "binance_oi_5m": {
         "observed": 217108,
@@ -64,40 +64,40 @@
     },
     "ETH": {
       "spot_5m": {
-        "observed": 234978,
+        "observed": 235296,
         "first_utc": "2024-10-01T00:00:00Z",
-        "last_utc": "2026-12-25T21:25:00Z",
-        "expected_in_observed_span": 234978,
+        "last_utc": "2026-12-26T23:55:00Z",
+        "expected_in_observed_span": 235296,
         "missing_in_span": 0,
         "coverage_pct": 100.0
       },
       "futures_5m": {
-        "observed": 234972,
+        "observed": 235290,
         "first_utc": "2024-10-01T00:00:00Z",
-        "last_utc": "2026-12-25T21:25:00Z",
-        "expected_in_observed_span": 234978,
+        "last_utc": "2026-12-26T23:55:00Z",
+        "expected_in_observed_span": 235296,
         "missing_in_span": 6,
-        "coverage_pct": 99.9974
+        "coverage_pct": 99.9975
       },
       "oi_15m": {
-        "observed": 6311,
+        "observed": 6417,
         "first_utc": "2026-10-21T03:45:00Z",
-        "last_utc": "2026-12-25T21:15:00Z"
+        "last_utc": "2026-12-26T23:45:00Z"
       },
       "liquidations_15m": {
-        "observed": 5817,
+        "observed": 5901,
         "first_utc": "2026-10-21T03:45:00Z",
-        "last_utc": "2026-12-25T21:15:00Z"
+        "last_utc": "2026-12-26T23:30:00Z"
       },
       "liquidations_1h": {
-        "observed": 1574,
+        "observed": 1601,
         "first_utc": "2026-10-21T04:00:00Z",
-        "last_utc": "2026-12-25T20:00:00Z"
+        "last_utc": "2026-12-26T23:00:00Z"
       },
       "funding_1h": {
-        "observed": 1577,
+        "observed": 1604,
         "first_utc": "2026-10-21T04:00:00Z",
-        "last_utc": "2026-12-25T20:00:00Z"
+        "last_utc": "2026-12-26T23:00:00Z"
       },
       "binance_oi_5m": {
         "observed": 216816,
@@ -116,28 +116,28 @@
   },
   "table_counts": {
     "BTC": {
-      "spot_5m": 234978,
-      "futures_5m": 234972,
-      "oi_15m": 6311,
-      "liquidations_15m": 5851,
-      "liquidations_1h": 1575,
-      "funding_1h": 1577,
+      "spot_5m": 235296,
+      "futures_5m": 235290,
+      "oi_15m": 6417,
+      "liquidations_15m": 5938,
+      "liquidations_1h": 1602,
+      "funding_1h": 1604,
       "binance_oi_5m": 217108,
       "binance_funding_settlements": 2190,
-      "research_5m": 234972,
+      "research_5m": 235290,
       "research_5m_with_binance_oi": 217108,
       "research_5m_with_actual_funding": 210720
     },
     "ETH": {
-      "spot_5m": 234978,
-      "futures_5m": 234972,
-      "oi_15m": 6311,
-      "liquidations_15m": 5817,
-      "liquidations_1h": 1574,
-      "funding_1h": 1577,
+      "spot_5m": 235296,
+      "futures_5m": 235290,
+      "oi_15m": 6417,
+      "liquidations_15m": 5901,
+      "liquidations_1h": 1601,
+      "funding_1h": 1604,
       "binance_oi_5m": 216816,
       "binance_funding_settlements": 2190,
-      "research_5m": 234972,
+      "research_5m": 235290,
       "research_5m_with_binance_oi": 216816,
       "research_5m_with_actual_funding": 210720
     }
